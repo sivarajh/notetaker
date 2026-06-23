@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notetaker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Notetaker</h1>
+      <button id="newNoteBtn">+ New Note</button>
+    </header>
+    <main>
+      <aside id="noteList" class="note-list"></aside>
+      <section class="editor">
+        <input id="titleInput" type="text" placeholder="Title">
+        <textarea id="bodyInput" placeholder="Write your note here..."></textarea>
+        <div class="editor-actions">
+          <span id="savedStatus" class="saved-status"></span>
+          <button id="deleteNoteBtn">Delete</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
